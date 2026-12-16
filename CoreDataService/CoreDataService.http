@@ -1,0 +1,6 @@
+@CoreDataService_HostAddress = http://localhost:5213
+
+GET {{CoreDataService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
